@@ -223,7 +223,6 @@ index,module,topic,color,feed,term,created,country,ratio,counter,pages,language,
 '0ac83dc83d',extremes,Flood,#030ba1,wmo,Flashflood Apache AZ,2026-10-23T07:50:00+00:00,United States,0.6237311585264486,1,1,en,CNA,North-America
 '9bb8c0a528',extremes,Flood,#030ba1,wmo,Flooding Boise Mountains,2026-10-23T07:50:00+00:00,United States,0.622559486288165,1,1,en,CNA,North-America
 '2dfb86050b',extremes,Fog,#d60d2b,wmo,Fog Osceola Clare,2026-10-23T07:50:00+00:00,United States,0.6221369439084624,1,1,en,CNA,North-America
-'a25ea03228',extremes,Earthquake,#870007,usgs,Earthquake Namibia,2026-10-22T07:51:00+00:00,Namibia,0.6185078169936638,1,1,en,WSAF,Africa
 '8a37e11c8f',extremes,Fog,#d60d2b,wmo,Fog Washington Ozaukee,2026-10-24T07:32:00+00:00,United States,0.6184935260760382,1,1,en,CNA,North-America
 'b4a15007a9',extremes,Fog,#d60d2b,wmo,Fog Norman Wells Tulita Region,2026-10-24T07:32:00+00:00,Canada,0.6157589078064551,1,1,en,NEN,North-America
 'bf47b82a91',extremes,Heat Wave,#c40202,acwe,heat wave Western Australia,2026-10-23T07:51:00+00:00,Australia,0.611802248635163,2,1,en,CAU,Oceania
