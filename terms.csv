@@ -91,13 +91,11 @@ index,module,topic,color,feed,term,created,country,ratio,counter,pages,language,
 'afd06422c3',extremes,Storm,#b3b2b1,wmo,Storm Wellington,2026-10-25T07:45:00+00:00,New Zealand,0.6676109261394739,2,2,en,NZ,Oceania
 '4296fe60b7',extremes,Storm,#b3b2b1,wmo,Storm Northern and Eastern Regions.,2026-10-26T08:02:00+00:00,Solomon Islands,0.6635141831875051,1,2,en,EPO,Oceania
 '56898792ff',extremes,Precipitation,#d60d2b,acwe,heavy rain Tasmania,2026-10-24T07:32:00+00:00,Australia,0.660695949657659,1,1,en,SAU,Oceania
-'aff561d50a',extremes,Storm,#b3b2b1,wmo,Storm New Zealand,2026-10-24T07:32:00+00:00,New Zealand,0.6606051210865874,1,2,en,NZ,Oceania
 '5c8ef0eb4f',extremes,Flood,#030ba1,wmo,Flood Northwest Plateau,2026-10-22T07:51:00+00:00,United States,0.6591074554823068,2,2,en,CNA,North-America
 '9c3c67bbc2',extremes,Storm,#b3b2b1,meteo,Wind Ireland,2026-10-20T07:51:00+00:00,Ireland,0.6512092044288367,1,2,en,NEU,Europe
 '531f521f39',extremes,Snow&Ice,#d60d2b,wmo,Frost United States,2026-10-24T07:32:00+00:00,United States,0.6485759045168994,2,3,en,CNA,North-America
 'd0e3e5206a',extremes,Storm,#b3b2b1,wmo,Storm Surge Wairarapa,2026-10-26T08:02:00+00:00,New Zealand,0.6424154564369666,1,1,en,NZ,Oceania
 '5bbe9c0082',extremes,Storm,#b3b2b1,wmo,Storm Surge Canada,2026-10-24T07:32:00+00:00,Canada,0.6384957583493882,1,2,en,NEN,North-America
-'c7ddfb217e',extremes,Precipitation,#d60d2b,acwe,heavy rain Victoria,2026-10-25T07:46:00+00:00,Australia,0.6383641346693688,2,2,en,SAU,Oceania
 'ff0ed04649',extremes,Precipitation,#d60d2b,wmo,Precipitation Westland District,2026-10-25T07:45:00+00:00,New Zealand,0.6381412170315532,1,1,en,NZ,Oceania
 'a345aca9eb',extremes,Heat Wave,#c40202,acwe,heatwave Victoria,2026-10-25T07:46:00+00:00,Australia,0.637648845559858,1,1,en,SAU,Oceania
 '69a1fef1a4',extremes,Precipitation,#d60d2b,wmo,Rain Grey and Buller districts,2026-10-25T07:45:00+00:00,New Zealand,0.6376107509795058,1,1,en,NZ,Oceania
@@ -130,3 +128,4 @@ index,module,topic,color,feed,term,created,country,ratio,counter,pages,language,
 '99548f4e12',extremes,Storm,#b3b2b1,wmo,Storm Valdez Narrows,2026-10-27T08:14:00+00:00,United States,0.5830794845716244,1,1,en,CNA,North-America
 '9cafb782b8',extremes,Flood,#030ba1,wmo,Flood Eddy NM,2026-10-25T07:45:00+00:00,United States,0.5774796676364056,1,1,en,CNA,North-America
 '515277a569',extremes,Flood,#030ba1,wmo,Flooding United Kingdom,2026-10-24T07:32:00+00:00,United Kingdom,0.5762881006273397,2,2,en,NEU,Europe
+'aff561d50a',extremes,Storm,#b3b2b1,wmo,Storm New Zealand,2026-10-24T07:32:00+00:00,New Zealand,0.5710036679235994,2,3,en,NZ,Oceania
