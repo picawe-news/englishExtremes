@@ -1,29 +1,14 @@
 index,module,topic,color,feed,term,created,country,ratio,counter,pages,language,ipcc,continent
 'dbcb53ece4',extremes,Snow&Ice,#d60d2b,wmo,Snow Canada,2026-10-20T07:51:00+00:00,Canada,0.8072485454628278,2,3,en,NEN,North-America
 'bc62ce389c',extremes,Flood,#030ba1,wmo,Flooding Queensland Maroochy River,2026-10-24T07:32:00+00:00,Australia,0.7837104020462325,1,2,en,CAU,Oceania
-'d567d1b2ba',extremes,Flood,#030ba1,wmo,Flood El Paso TX,2026-10-26T08:02:00+00:00,United States,0.7788366821875836,1,2,en,CNA,North-America
-'83923f83ef',extremes,Storm,#b3b2b1,aidr,storm Australia,2026-10-07T09:06:00+00:00,Australia,0.7776342174955497,0,1,en,EAU,Oceania
 '1617e554bb',extremes,Storm,#b3b2b1,wmo,Storm Surge Coastal and offshore areas.,2026-10-12T09:36:00+00:00,Belize,0.7772970855943047,1,3,en,SCA,North-America
 '56898792ff',extremes,Precipitation,#d60d2b,acwe,heavy rain Tasmania,2026-10-24T07:32:00+00:00,Australia,0.7771128643031282,0,1,en,SAU,Oceania
-'550c414dfb',extremes,Storm,#b3b2b1,aidr,Storm Queensland Storms and Floods October 2020,2026-10-10T08:50:00+00:00,Australia,0.7770731412263634,0,1,en,EAU,Oceania
 'c7ddfb217e',extremes,Precipitation,#d60d2b,acwe,heavy rain Victoria,2026-10-25T07:46:00+00:00,Australia,0.7753785923052934,0,1,en,SAU,Oceania
 'f77dd544c5',extremes,Flood,#030ba1,wmo,Flooding Archuleta CO,2026-10-23T07:50:00+00:00,United States,0.7753214519354054,1,2,en,CNA,North-America
-'460c2ad2ba',extremes,Storm,#b3b2b1,aidr,Storm extreme weather event South Australia September 2016,2026-10-18T07:23:00+00:00,Australia,0.7729703238815464,0,1,en,SAU,Oceania
-'dd6493c331',extremes,Storm,#b3b2b1,aidr,thunderstorm Australia,2026-10-11T09:12:00+00:00,Australia,0.7705137603412046,0,1,en,EAU,Oceania
-'d1a294ec0a',extremes,Drought,#edc291,edo,Drought Guyana,2026-10-20T07:51:00+00:00,Guyana,0.7699026955034924,0,1,en,NSA,South-America
 '6ebf25a0b6',extremes,Flood,#030ba1,acwe,high water level Tasmania,2026-10-23T07:51:00+00:00,Australia,0.7680988302226907,0,1,en,SAU,Oceania
-'354110e18f',extremes,Wildfire,#d60d2b,effis,Bushfire United Kingdom,2026-10-20T07:51:00+00:00,United Kingdom,0.7666638483616731,0,1,en,NEU,Europe
 '6af3e7612f',extremes,Storm,#b3b2b1,wmo,Storm Christchurch,2026-10-25T07:45:00+00:00,New Zealand,0.76584233575326,1,2,en,NZ,Oceania
-'03d5c98bdb',extremes,Wildfire,#d60d2b,effis,Wildfire United Kingdom,2026-10-20T07:51:00+00:00,United Kingdom,0.7657971897104524,0,1,en,NEU,Europe
-'cef1295ec5',extremes,Wildfire,#d60d2b,effis,Wild Fire United Kingdom,2026-10-20T07:51:00+00:00,United Kingdom,0.7650435016684338,0,1,en,NEU,Europe
 '9978c51a63',extremes,Heat Wave,#c40202,acwe,mild winter Victoria,2026-10-23T07:51:00+00:00,Australia,0.7640536372539372,0,1,en,SAU,Oceania
 'de73f97ff0',extremes,Wildfire,#d60d2b,acwe,wildfire Western Australia,2026-10-21T07:55:00+00:00,Australia,0.763589335051067,0,1,en,CAU,Oceania
-'3ddfc7ebec',extremes,Flood,#030ba1,wmo,Flood Jamaica,2026-10-24T07:32:00+00:00,Jamaica,0.7618816866917462,4,2,en,CAR,North-America
-'812f1b244b',extremes,Storm,#b3b2b1,wmo,Storm Queensland Gold Coast Waters,2026-10-24T07:32:00+00:00,Australia,0.7615425829513935,1,2,en,CAU,Oceania
-'2072c25fd3',extremes,Drought,#edc291,edo,Dry Spell Guyana,2026-10-11T09:12:00+00:00,Guyana,0.760754290500906,0,1,en,NSA,South-America
-'09deb2b40e',extremes,Drought,#edc291,edo,Lack of Rain Belize,2026-10-17T07:08:00+00:00,Belize,0.7598957189432146,0,1,en,SCA,North-America
-'b8b3dce5ca',extremes,Wildfire,#d60d2b,effis,Bushfire Powys United Kingdom,2026-10-20T07:51:00+00:00,United Kingdom,0.7588166896321454,0,1,en,NEU,Europe
-'21c16ecf53',extremes,Wildfire,#d60d2b,effis,Bushfire United Kingdom Central Valleys Rhondda Cynon Taf,2026-10-20T07:51:00+00:00,United Kingdom,0.7561512165947161,0,1,en,NEU,Europe
 'b0903e574b',extremes,Storm,#b3b2b1,meteo,Storm Ireland,2026-10-13T09:40:00+00:00,Ireland,0.7557539995095583,1,3,en,NEU,Europe
 'ec60b7df34',extremes,Heat Wave,#c40202,wmo,Heat Wave United States,2026-10-25T07:45:00+00:00,United States,0.7526245596806318,2,3,en,CNA,North-America
 '5b34407f4a',extremes,Wildfire,#d60d2b,acwe,wildfire Tasmania,2026-10-23T07:51:00+00:00,Australia,0.7482315438660839,2,2,en,SAU,Oceania
@@ -32,7 +17,6 @@ index,module,topic,color,feed,term,created,country,ratio,counter,pages,language,
 'c22c0da855',extremes,Precipitation,#d60d2b,wmo,Precipitation Canada,2026-10-23T07:50:00+00:00,Canada,0.737067080621012,0,1,en,NEN,North-America
 'e0bb0d7e8a',extremes,Flood,#030ba1,wmo,Flood Lake FL Volusia FL,2026-10-27T08:14:00+00:00,United States,0.7335494666986241,0,1,en,CNA,North-America
 '62423e6c71',extremes,Flood,#030ba1,wmo,Flashflood Cibola NM Valencia NM,2026-10-26T08:02:00+00:00,United States,0.7329346372153667,0,1,en,CNA,North-America
-'7e75318f27',extremes,Flood,#030ba1,wmo,Flooding Bering Strait Coast,2026-10-24T07:32:00+00:00,United States,0.7325469993051658,0,1,en,CNA,North-America
 'dc331f4837',extremes,Storm,#b3b2b1,wmo,Storm Surge Howe Sound,2026-10-25T07:45:00+00:00,Canada,0.7313703760036377,0,1,en,NEN,North-America
 'ee3251f277',extremes,Storm,#b3b2b1,wmo,Storm New South Wales Eden Coast,2026-10-26T08:02:00+00:00,Australia,0.7310630832546585,0,1,en,CAU,Oceania
 '50afd5e593',extremes,Flood,#030ba1,wmo,Flood Presidio TX,2026-10-27T08:14:00+00:00,United States,0.7309619757919115,0,1,en,CNA,North-America
@@ -57,14 +41,11 @@ index,module,topic,color,feed,term,created,country,ratio,counter,pages,language,
 'cf98678dec',extremes,Flood,#030ba1,wmo,Flashflood Shishmaref Bering Strait Coast,2026-10-22T07:51:00+00:00,United States,0.7180091239229189,0,1,en,CNA,North-America
 '854af57bd3',extremes,Fog,#d60d2b,wmo,Fog Canada,2026-10-23T07:50:00+00:00,Canada,0.7178026393960719,2,3,en,NEN,North-America
 'ae11a12503',extremes,Snow&Ice,#d60d2b,wmo,Frost Mono,2026-10-22T07:51:00+00:00,United States,0.7164232420332428,0,1,en,CNA,North-America
-'c39ebe40a1',extremes,Flood,#030ba1,wmo,Flashflood Monroe Middle Keys,2026-10-21T07:55:00+00:00,United States,0.716314303804702,0,1,en,CNA,North-America
 'f4e15912b7',extremes,Tropical Cyclone,#4f4f4f,wmo,Typhoon Seychelles,2026-10-24T07:32:00+00:00,Seychelles,0.716064992618922,0,1,en,EIO,Africa
 'b709798bf8',extremes,Flood,#030ba1,wmo,Flooding Coastal Horry,2026-10-27T08:14:00+00:00,United States,0.7151949143059166,0,1,en,CNA,North-America
 'd53b06e5b2',extremes,Flood,#030ba1,wmo,Flashflood Keswick Campsite,2026-10-26T08:02:00+00:00,United Kingdom,0.7138476297975928,0,1,en,NEU,Europe
 '3cf1d049fc',extremes,Storm,#b3b2b1,wmo,Storm North Vancouver Island,2026-10-24T07:32:00+00:00,Canada,0.7137715465192807,3,2,en,NEN,North-America
-'26b4e7a767',extremes,Flood,#030ba1,wmo,Flooding Northern Outer Banks,2026-10-18T07:23:00+00:00,United States,0.7133106774848403,1,2,en,CNA,North-America
 'c605f8759a',extremes,Earthquake,#870007,usgs,Earthquake Guam,2026-10-22T07:51:00+00:00,Guam,0.7129757092623362,0,1,en,NPO,Pacific Ocean
-'fd39411ad8',extremes,Wildfire,#d60d2b,effis,Wildfire United Kingdom Bridgend and Neath Port Talbot Neath Port Talbot,2026-10-21T07:55:00+00:00,United Kingdom,0.7101107395067168,0,1,en,NEU,Europe
 'a045edefec',extremes,Storm,#b3b2b1,wmo,Storm Bering Sea Offshore East of 171W,2026-10-22T07:51:00+00:00,United States,0.7094767827162087,0,1,en,CNA,North-America
 'fc46dd8ed6',extremes,Flood,#030ba1,wmo,Flooding Sawtooth Stanley Basin,2026-10-22T07:51:00+00:00,United States,0.7085232989691573,0,1,en,CNA,North-America
 '995639f10c',extremes,Earthquake,#870007,usgs,Earthquake Inarajan Village,2026-10-24T07:32:00+00:00,Guam,0.7081606902022859,0,1,en,NPO,Pacific Ocean
@@ -73,9 +54,7 @@ index,module,topic,color,feed,term,created,country,ratio,counter,pages,language,
 '7f706810c1',extremes,Flood,#030ba1,wmo,Flood United Kingdom,2026-10-25T07:45:00+00:00,United Kingdom,0.7044533708440319,2,3,en,NEU,Europe
 '33c50fa0d2',extremes,Drought,#edc291,edo,Dry Spell Fiji,2026-10-23T07:51:00+00:00,Fiji,0.7017111683547852,0,1,en,,
 '776c386188',extremes,Snow&Ice,#d60d2b,wmo,Snow Little Belt and Highwood Mountains,2026-10-23T07:50:00+00:00,United States,0.6995883038905667,0,1,en,CNA,North-America
-'a7fe98a481',extremes,Snow&Ice,#d60d2b,wmo,Ice Southern Seward Peninsula Coast,2026-10-22T07:51:00+00:00,United States,0.6980299245258432,0,1,en,CNA,North-America
 'bed5fb97f8',extremes,Precipitation,#d60d2b,acwe,precipitation Victoria,2026-10-24T07:32:00+00:00,Australia,0.6966227131582865,0,1,en,SAU,Oceania
-'de9ee7d9af',extremes,Flood,#030ba1,wmo,Flashflood Queensland Coochin Creek,2026-10-22T07:51:00+00:00,Australia,0.6954155483961536,0,1,en,CAU,Oceania
 '30dd1a71a3',extremes,Storm,#b3b2b1,wmo,Storm Surge Saint Matthew Island Waters,2026-10-23T07:50:00+00:00,United States,0.6936763784785983,0,1,en,CNA,North-America
 '78851ec32a',extremes,Precipitation,#d60d2b,wmo,Precipitation Ireland,2026-10-24T07:32:00+00:00,Ireland,0.6913834344249461,0,1,en,NEU,Europe
 'c47b93a96c',extremes,Drought,#edc291,edo,Dryness Falkland Islands,2026-10-24T07:32:00+00:00,Falkland Islands,0.6906869792542907,0,1,en,SSA,South-America
@@ -87,35 +66,20 @@ index,module,topic,color,feed,term,created,country,ratio,counter,pages,language,
 '2f5808d63b',extremes,Storm,#b3b2b1,wmo,Storm Surge United Kingdom,2026-10-23T07:50:00+00:00,United Kingdom,0.6788354254648187,0,1,en,NEU,Europe
 '5f0b5d6b9a',extremes,Flood,#030ba1,wmo,Flooding Montezuma CO,2026-10-23T07:50:00+00:00,United States,0.678385306261306,0,1,en,CNA,North-America
 'f0f611b883',extremes,Storm,#b3b2b1,wmo,Storm Churchill,2026-10-24T07:32:00+00:00,Canada,0.67736703687789,2,2,en,NEN,North-America
-'88eb4187d9',extremes,Flood,#030ba1,wmo,Flooding Northwest Plateau,2026-10-21T07:55:00+00:00,United States,0.6692281028043607,2,2,en,CNA,North-America
 '3281a2283c',extremes,Snow&Ice,#d60d2b,wmo,Frost Canada,2026-10-22T07:51:00+00:00,Canada,0.6682339743193338,2,3,en,NEN,North-America
-'afd06422c3',extremes,Storm,#b3b2b1,wmo,Storm Wellington,2026-10-25T07:45:00+00:00,New Zealand,0.6676109261394739,2,2,en,NZ,Oceania
 '4296fe60b7',extremes,Storm,#b3b2b1,wmo,Storm Northern and Eastern Regions.,2026-10-26T08:02:00+00:00,Solomon Islands,0.6635141831875051,1,2,en,EPO,Oceania
+'d567d1b2ba',extremes,Flood,#030ba1,wmo,Flood El Paso TX,2026-10-26T08:02:00+00:00,United States,0.662161194859446,2,2,en,CNA,North-America
 '5c8ef0eb4f',extremes,Flood,#030ba1,wmo,Flood Northwest Plateau,2026-10-22T07:51:00+00:00,United States,0.6591074554823068,2,2,en,CNA,North-America
 '9c3c67bbc2',extremes,Storm,#b3b2b1,meteo,Wind Ireland,2026-10-20T07:51:00+00:00,Ireland,0.6512092044288367,1,2,en,NEU,Europe
 '531f521f39',extremes,Snow&Ice,#d60d2b,wmo,Frost United States,2026-10-24T07:32:00+00:00,United States,0.6485759045168994,2,3,en,CNA,North-America
 'd0e3e5206a',extremes,Storm,#b3b2b1,wmo,Storm Surge Wairarapa,2026-10-26T08:02:00+00:00,New Zealand,0.6424154564369666,1,1,en,NZ,Oceania
 '5bbe9c0082',extremes,Storm,#b3b2b1,wmo,Storm Surge Canada,2026-10-24T07:32:00+00:00,Canada,0.6384957583493882,1,2,en,NEN,North-America
-'ff0ed04649',extremes,Precipitation,#d60d2b,wmo,Precipitation Westland District,2026-10-25T07:45:00+00:00,New Zealand,0.6381412170315532,1,1,en,NZ,Oceania
-'a345aca9eb',extremes,Heat Wave,#c40202,acwe,heatwave Victoria,2026-10-25T07:46:00+00:00,Australia,0.637648845559858,1,1,en,SAU,Oceania
-'69a1fef1a4',extremes,Precipitation,#d60d2b,wmo,Rain Grey and Buller districts,2026-10-25T07:45:00+00:00,New Zealand,0.6376107509795058,1,1,en,NZ,Oceania
 '5ec8a07269',extremes,Heat Wave,#c40202,wmo,Heat Wave Queensland Gulf Country District.,2026-10-26T08:02:00+00:00,Australia,0.6359427930593303,1,1,en,CAU,Oceania
-'af8d91c7e8',extremes,Storm,#b3b2b1,wmo,Storm Marlborough,2026-10-25T07:45:00+00:00,New Zealand,0.6356643085480568,1,1,en,NZ,Oceania
-'38af90da81',extremes,Storm,#b3b2b1,wmo,Storm Surge South Australia Spencer Gulf,2026-10-25T07:45:00+00:00,Australia,0.6347507386242921,1,1,en,CAU,Oceania
 '25007c63f2',extremes,Flood,#030ba1,wmo,Flooding Queensland Mungallala Creek,2026-10-26T08:02:00+00:00,Australia,0.6343047834254284,1,1,en,CAU,Oceania
-'8f4356e24a',extremes,Flood,#030ba1,wmo,Flood Queensland Mungallala Creek,2026-10-25T07:45:00+00:00,Australia,0.6335101079582042,1,1,en,CAU,Oceania
-'ba6a416d46',extremes,Storm,#b3b2b1,wmo,Storm Surge Otago,2026-10-25T07:45:00+00:00,New Zealand,0.633492537415868,1,1,en,NZ,Oceania
-'c1cf50f134',extremes,Precipitation,#d60d2b,wmo,Precipitation Tararua Range,2026-10-25T07:45:00+00:00,New Zealand,0.6331094380004835,1,1,en,NZ,Oceania
-'7aae89b8a6',extremes,Flood,#030ba1,wmo,Flashflood Queensland Maroochy River,2026-10-25T07:45:00+00:00,Australia,0.6321665652443706,1,1,en,CAU,Oceania
 '6fc6c9445e',extremes,Snow&Ice,#d60d2b,wmo,Freezing Australia,2026-10-25T07:45:00+00:00,Australia,0.6306481771582638,2,3,en,CAU,Oceania
-'cc236a4cfe',extremes,Flood,#030ba1,wmo,Flooding Rio Arriba NM,2026-10-25T07:45:00+00:00,United States,0.6294600158169334,1,1,en,CNA,North-America
-'08c4e422cd',extremes,Flood,#030ba1,wmo,Flooding Rio Grande CO,2026-10-25T07:45:00+00:00,United States,0.6273258647557007,1,1,en,CNA,North-America
 'ed9de68927',extremes,Flood,#030ba1,wmo,Flood Queensland Six Mile Creek,2026-10-27T08:14:00+00:00,Australia,0.6272164650437528,1,1,en,CAU,Oceania
-'0686dda28c',extremes,Flood,#030ba1,wmo,Flood Monroe Upper Keys,2026-10-25T07:45:00+00:00,United States,0.6272107381832384,1,1,en,CNA,North-America
-'b6b9c97c91',extremes,Flood,#030ba1,wmo,Flashflood Kane UT San Juan UT,2026-10-25T07:45:00+00:00,United States,0.6264843039050113,1,1,en,CNA,North-America
 'e40f8944db',extremes,Fog,#d60d2b,wmo,Fog Converse County Lower Elevations,2026-10-27T08:14:00+00:00,United States,0.6255064154647854,1,1,en,CNA,North-America
 '3d9ce39ad5',extremes,Flood,#030ba1,wmo,Flooding Queensland Six Mile Creek,2026-10-27T08:14:00+00:00,Australia,0.6244560976099642,1,1,en,CAU,Oceania
-'35fa574ff8',extremes,Flood,#030ba1,wmo,Flood Alamosa CO,2026-10-26T08:02:00+00:00,United States,0.6215663321856038,1,1,en,CNA,North-America
 '5b6e7863c8',extremes,Flood,#030ba1,acwe,high water level Victoria,2026-10-27T08:14:00+00:00,Australia,0.6032832684428875,1,2,en,SAU,Oceania
 '99548f4e12',extremes,Storm,#b3b2b1,wmo,Storm Valdez Narrows,2026-10-27T08:14:00+00:00,United States,0.5830794845716244,1,1,en,CNA,North-America
 '515277a569',extremes,Flood,#030ba1,wmo,Flooding United Kingdom,2026-10-24T07:32:00+00:00,United Kingdom,0.5762881006273397,2,2,en,NEU,Europe
