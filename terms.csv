@@ -1,7 +1,13 @@
 index,module,topic,color,feed,term,created,country,ratio,counter,pages,language,ipcc,continent
 'dbcb53ece4',extremes,Snow&Ice,#d60d2b,wmo,Snow Canada,2026-10-20T07:51:00+00:00,Canada,0.8072485454628278,2,3,en,NEN,North-America
 'bc62ce389c',extremes,Flood,#030ba1,wmo,Flooding Queensland Maroochy River,2026-10-24T07:32:00+00:00,Australia,0.7837104020462325,1,2,en,CAU,Oceania
+'83923f83ef',extremes,Storm,#b3b2b1,aidr,storm Australia,2026-10-07T09:06:00+00:00,Australia,0.7776342174955497,0,1,en,EAU,Oceania
+'56898792ff',extremes,Precipitation,#d60d2b,acwe,heavy rain Tasmania,2026-10-24T07:32:00+00:00,Australia,0.7771128643031282,0,1,en,SAU,Oceania
+'550c414dfb',extremes,Storm,#b3b2b1,aidr,Storm Queensland Storms and Floods October 2020,2026-10-10T08:50:00+00:00,Australia,0.7770731412263634,0,1,en,EAU,Oceania
+'c7ddfb217e',extremes,Precipitation,#d60d2b,acwe,heavy rain Victoria,2026-10-25T07:46:00+00:00,Australia,0.7753785923052934,0,1,en,SAU,Oceania
 'f77dd544c5',extremes,Flood,#030ba1,wmo,Flooding Archuleta CO,2026-10-23T07:50:00+00:00,United States,0.7753214519354054,1,2,en,CNA,North-America
+'b0903e574b',extremes,Storm,#b3b2b1,meteo,Storm Ireland,2026-10-13T09:40:00+00:00,Ireland,0.7747164737927357,0,1,en,NEU,Europe
+'460c2ad2ba',extremes,Storm,#b3b2b1,aidr,Storm extreme weather event South Australia September 2016,2026-10-18T07:23:00+00:00,Australia,0.7729703238815464,0,1,en,SAU,Oceania
 '6af3e7612f',extremes,Storm,#b3b2b1,wmo,Storm Christchurch,2026-10-25T07:45:00+00:00,New Zealand,0.76584233575326,1,2,en,NZ,Oceania
 'ec60b7df34',extremes,Heat Wave,#c40202,wmo,Heat Wave United States,2026-10-25T07:45:00+00:00,United States,0.7526245596806318,2,3,en,CNA,North-America
 '50afd5e593',extremes,Flood,#030ba1,wmo,Flood Presidio TX,2026-10-27T08:14:00+00:00,United States,0.7309619757919115,0,1,en,CNA,North-America
